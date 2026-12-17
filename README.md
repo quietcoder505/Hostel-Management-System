@@ -68,9 +68,3 @@ The table contains the following columns:
 ## Author
 
 **Aiyeshwarya**
-
-College Register Number: `721225ITDA02`
-
----
-
-*This project was developed as part of a college Web Application Development assignment.*
